@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" href="pi.css" />
+		<script src="pi.js"></script>
+	</head>
+	<body>
+		<div class="item">
+			<label for="sink">出力デバイス</label>
+			<select id="sink">
+				<option value="" data-fixed>（選択してください）</option>
+			</select>
+		</div>
+		<div class="item">
+			<label for="app">アプリケーション</label>
+			<select id="app">
+				<option value="" data-fixed>（指定なし：既定の出力を切り替える）</option>
+			</select>
+		</div>
+		<p class="note">アプリを指定すると、そのアプリの音だけを選んだデバイスに出します。点灯中のキーをもう一度押すと解除します。</p>
+	</body>
+</html>

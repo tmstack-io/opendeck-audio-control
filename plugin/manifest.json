@@ -1,0 +1,29 @@
+{
+	"Name": "Audio Control",
+	"Description": "音声出力先の切り替えと音量の設定（PipeWire / pactl）",
+	"Author": "tmstack-io",
+	"Version": "0.1.0",
+	"CodePathLin": "plugin.mjs",
+	"Icon": "icons/plugin",
+	"Category": "Audio Control",
+	"OS": [{ "Platform": "linux" }],
+	"Actions": [
+		{
+			"Name": "出力先の切り替え",
+			"UUID": "local.audiocontrol.output",
+			"Icon": "icons/output",
+			"Tooltip": "既定の出力、または指定したアプリの出力先を切り替える",
+			"DisableAutomaticStates": true,
+			"States": [{ "Image": "icons/output" }, { "Image": "icons/output-on" }],
+			"PropertyInspectorPath": "pi/output.html"
+		},
+		{
+			"Name": "音量",
+			"UUID": "local.audiocontrol.volume",
+			"Icon": "icons/volume",
+			"Tooltip": "マスタ、または指定したアプリの音量を設定値にする",
+			"States": [{ "Image": "icons/volume" }],
+			"PropertyInspectorPath": "pi/volume.html"
+		}
+	]
+}
